@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WebMarkdownPlus Options</title>
+    <style>
+      :root {
+        color-scheme: light;
+      }
+      body {
+        margin: 0;
+        padding: 20px;
+        font-family: "Hiragino Sans", "Noto Sans JP", sans-serif;
+        color: #202124;
+        background: #f7f9fc;
+      }
+      .card {
+        max-width: 420px;
+        background: #fff;
+        border: 1px solid #dfe3eb;
+        border-radius: 10px;
+        padding: 16px;
+      }
+      h1 {
+        font-size: 18px;
+        margin: 0 0 12px;
+      }
+      label {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+      .status {
+        margin-top: 10px;
+        font-size: 13px;
+        color: #4f5969;
+        min-height: 1.2em;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h1>WebMarkdownPlus</h1>
+      <label>
+        <input type="checkbox" id="enabled" />
+        拡張機能を有効にする
+      </label>
+      <div id="status" class="status"></div>
+    </div>
+    <script src="options.js"></script>
+  </body>
+</html>
